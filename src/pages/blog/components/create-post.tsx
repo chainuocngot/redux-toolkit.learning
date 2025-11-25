@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react"
 import type { PostType } from "../../../types/blog"
 import { useDispatch, useSelector } from "react-redux"
-import { addPost, cancelEditingPost, finishEditingPost } from "../reducer"
 import type { RootState } from "../../../store"
+import { addPost, cancelEditingPost, finishEditingPost } from "../slice"
 
 const initialState: PostType = {
   id: "",
